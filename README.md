@@ -29,7 +29,6 @@ While it hosts the full suite of Omni tools — **Omni1**, **OmniScope**, **Omni
 - **Omni1** – Generate high-precision 1G1R ROM sets  
 - **OmniScope** – Filter, customize, and generate DAT files  
 - **OmniSelect** – Build curated collections, view public sets, and download `.dat` files  
-- **OmniBridge** – Scan local directories, verify ROMs, and generate JDownloader download files  
 
 ### Online & Accessible
 - Fully browser-based platform  
